@@ -1,0 +1,58 @@
+@media screen and (width<=1024px){
+    .hero-sec{
+        width: 30vw;
+        height: 80vh;
+        background-color: aqua;
+    }
+    
+}
+.hero-sec3{
+    width: 500px;
+    height: 500px;
+    background-color: brown;
+}
+.imgg7>img{
+    width: 700px;
+    height: 600px;
+
+}
+@media screen and (width<=1351){
+    .cartmain{
+        width: 300px;
+        height: 500px;
+        background-color: aqua;
+        border: 2px solid black;
+        display: grid;
+        grid-template-rows: 3;
+        padding: 0;
+
+    }
+    
+}
+@media screen and (width>=1024){
+    .cartmain{
+        width: 300px;
+        height: 500px;
+        background-color: aqua;
+        border: 2px solid black;
+        display: grid;
+        grid-template-rows: 3;
+    }   
+}
+.cardhead{
+    width: 300px;
+margin-left: ;
+}
+.nami{
+    margin-left: 50px;
+    font-size: 12px;
+}
+@media screen and (width>=724){
+    .navbar{
+    position: absolute;
+    top: 10px;
+    margin-top: -100px;
+}
+
+}
+
